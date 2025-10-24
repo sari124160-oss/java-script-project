@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הגדרות משתמש</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-background.jpg">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/setting.css">
+</head>
+
+<body>
+
+    <div id="navbar">
+        <a href="../html/index.html" class="options" id="logo"><img src="../img/logo.png"></a>
+        <div id="menu">
+            <a href="../html/index.html" class="options">דף הבית</a>
+            <a href="../html/catalog.html" class="options">קולקציות</a>
+            <a href="../html/about.html" class="options">למה אופטיקידס?</a>
+            <a href="" class="options">צור קשר</a>
+            <a href="../html/eligibility.html" class="options">קופות חולים</a>
+        </div>
+        <div id="iconsMenu">
+            <div id="hello"></div>
+            <a href="../html/login.html" class="options" title="התחברות/הרשמה"><img id="user" src="../img/user.jpg"></a>
+            <a href="../html/setting.html" class="options" title="הגדרות עיצוב"><img src="../img/Paintbrush.jpg"></a>
+            <div class="options" onclick="openCart()">
+                <div id="count"></div><img src="../img/bag.png">
+            </div>
+        </div>
+        <div id="sideCart" class="side-cart"></div>
+        <div id="overlay" class="overlay" onclick="closeCart()"></div>
+    </div>
+    <form onsubmit="saveSetting()">
+        <div id="colorText">
+            <label for="colorTextSelect">בחר צבע טקסט:</label><br>
+            <select id="colorTextSelect" name="colorText">
+                <option value="תכלת">תכלת</option>
+                <option value="צהוב">צהוב</option>
+                <option value="ורוד">ורוד</option>
+            </select>
+        </div>
+
+        <div id="fontSize">
+            <label for="fontSizeSelect">בחר גודל גופן:</label><br>
+            <select id="fontSizeSelect" name="fontSize">
+                <option value="בינוני">בינוני</option>
+                <option value="גדול">גדול</option>
+                <option value="קטן">קטן</option>
+            </select>
+        </div>
+
+        <div id="backgroundColor">
+            <label for="backgroundColorSelect">בחר צבע רקע:</label><br>
+            <select id="backgroundColorSelect" name="backgroundColor">
+                <option value="לבן">לבן</option>
+                <option value="אפור">אפור</option>
+            </select>
+        </div>
+        <button type="submit">שמור עיצוב</button>
+    </form>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

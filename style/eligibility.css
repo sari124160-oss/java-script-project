@@ -1,0 +1,204 @@
+body {
+    background-color: #f0f8ff; 
+    color: #333;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: right;
+    overflow-x: hidden;
+}
+ .health-funds-page-content {
+    max-width: 1000px; 
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+} 
+
+/* סקציית Hero (כותרת ראשית) */
+.hero-health-funds {
+    background-color: rgb(252, 194, 63); /* צהוב-כתום */
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+.hero-health-funds p {
+    font-size: 1.5em;
+} 
+
+/* סקציית בדיקת קופות חולים */
+.health-funds-checker-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.health-funds-checker-section h2 {
+    font-size: 2.5em;
+    color: rgb(247, 105, 149); /* ורוד */
+    margin-bottom: 25px;
+}
+
+.health-funds-checker-section p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.fund-selection-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+    direction: rtl; /* הטופס מימין לשמאל */
+}
+
+.select-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* יישור טקסט לימין */
+    gap: 8px;
+}
+
+.select-group label {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #444;
+}
+
+.select-group select {
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1.1em;
+    min-width: 200px;
+    background-color: #f9f9f9;
+    color: #333;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    text-align: right; /* יישור הטקסט בתוך ה-select */
+    direction: rtl; /* ליישור הפנימי של האופציות */
+}
+
+.select-group select:focus {
+    border-color: #1dcece; /* כחול-טורקיז בפוקוס */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(30, 206, 206, 0.2);
+}
+
+#checkBenefitsBtn {
+    background-color: #1dcece; /* כחול-טורקיז */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 30px; /* מרווח מהשדות בחירה */
+}
+
+#checkBenefitsBtn:hover {
+    background-color: #17a7a7; /* גוון כהה יותר */
+    transform: translateY(-3px);
+}
+
+
+.benefits-result.error {
+    border-color: rgb(247, 105, 149); /* ורוד לשגיאות */
+    background-color: #ffebeb;
+}
+
+.benefits-result h3 {
+    font-size: 2em;
+    color: #1dcece; /* כחול-טורקיז */
+    margin-bottom: 15px;
+}
+
+.benefits-result p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.benefits-result ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.benefits-result ul li {
+    font-size: 1.1em;
+    color: #444;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    text-align: right;
+}
+
+.benefits-result ul li .benefit-icon {
+    color: rgb(252, 194, 63); /* צהוב-כתום לאייקון V */
+    font-size: 1.3em;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.initial-message {
+    font-style: italic;
+    color: #888;
+    text-align: center; /* מרכז את הודעת הפתיחה */
+    width: 100%;
+}
+
+.schedule-appointment-btn {
+    background-color: rgb(247, 105, 149); /* ורוד */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 25px; /* מרווח מההטבות */
+    text-decoration: none; /* לוודא שאין קו תחתון */
+    display: inline-block; /* כדי שהריפוד יעבוד */
+}
+/* סקציית מידע נוסף וקריאה לפעולה (בדומה לדף האודות) */
+.additional-info-cta {
+    background-color: #1dcece; 
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 60px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-button {
+    background-color: white;
+    color: #1dcece;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+
+

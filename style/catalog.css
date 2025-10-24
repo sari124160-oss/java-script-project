@@ -1,0 +1,192 @@
+#top {
+  padding-top: 10vh;
+  height: 55vh;
+  background-image: url('../img/catalog.jpg'); 
+  background-repeat: no-repeat;       
+  background-size: cover;            
+  background-position: center; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 10vh;
+}
+
+#types {
+  display: flex;
+  justify-content: center;
+  gap: 3%;
+  height: 15vh;
+  align-items: center;
+  direction: rtl;
+  margin-bottom: 1.5%;
+}
+.buttonType {
+  background-color: white;
+  color: rgb(120, 116, 116);
+  border-radius: 25px;
+  border: 2px solid rgb(120, 116, 116); /* הגדרה מלאה */
+  width: 150px;
+  height: 50px;
+  font-size: 25px;
+  box-shadow: none;
+  outline: none;
+  cursor: pointer;
+  font-family: "Rubik", sans-serif;
+}
+
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5%;
+}
+.product {
+  height: 50vh;
+  width: 26%;
+  background-color: rgb(242, 243, 244);
+  margin-bottom: 4%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  border-radius: 3%;
+  border: 3px solid rgb(242, 243, 244);
+  cursor: pointer;
+}
+.product img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-top: 20px;
+}
+
+.descreption {
+  direction: rtl;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.descreption h4,
+h3,
+p {
+  margin: 7px;
+}
+
+.productDetails {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(212, 208, 208, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.1);
+  transition: visibility 0s linear 0.25s, opacity 0.25s 0s, transform 0.25s;
+}
+.productDetailsContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 2rem;
+  width: 50%;
+  height: 60vh;
+  display: flex;
+  flex-direction: row;
+  direction: rtl;
+  gap: 2rem;
+}
+
+.productDetailsContent img {
+  background-color: rgb(242, 243, 244);
+  width: 45%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+  gap: 1.5rem;
+  direction: rtl;
+}
+
+.productInfo h3 {
+  font-size: 28px;
+  margin: 0;
+  direction: rtl;
+}
+
+.productInfo h4 {
+  font-size: 24px;
+  margin: 0;
+  direction: rtl;
+}
+
+.productInfo p {
+  font-size: 18px;
+  margin: 0;
+  direction: rtl;
+}
+
+.closeButton {
+  float: right;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  font-family: "Rubik", sans-serif;
+  cursor: pointer;
+  font-size: 40px;
+  border-radius: 50%;
+  color: #1dcece;
+  border: 2px solid #1dcece;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.closeButton:hover {
+  background-color: #1dcece;
+  color: white;
+}
+
+.show-modal {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+  transition: visibility 0s linear 0s, opacity 0.25s 0s, transform 0.25s;
+}
+.containerButton {
+  display: flex;
+  justify-content: center;
+  gap: 2%;
+  margin-top: 7%;
+  width: 100%;
+}
+
+.containerButton button,.descreption button {
+  flex: 1;
+  width: 150px;
+  height: 40px;
+  font-size: 22px;
+  font-family: "Rubik", sans-serif;
+  border-radius: 30px;
+  border: 2px solid #1dcece;
+  background-color: white;
+  color: #1dcece;
+  cursor: pointer;
+}
+
+.containerButton button:hover ,.descreption button:hover {
+  background-color: #1dcece;
+  color: white;
+}
+
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>הרשמה</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-background.jpg" />
+    <link rel="stylesheet" href="../style/login.css" />
+</head>
+
+<body onload="fillInputs()">
+    <div id="containerForm">
+        <h1>הרשמה</h1>
+        <form onsubmit="saveUser()">
+            <input type="text" placeholder="שם מלא" pattern="[^0-9]*"  required />
+            <input type="email" id="emailInput" placeholder="אימייל" required />
+            <input type="tel" placeholder="טלפון" pattern="[\d 0-9]*" required/>
+            <input type="password" id="passwordInput" placeholder="סיסמה" required />
+            <button type="submit">הירשם</button>
+            <p>יש לך כבר חשבון? <a href="../html/login.html">התחבר</a></p>
+        </form>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpticKids</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-background.jpg">
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body onload="loudImg()">
+    <div id="navbar">
+        <a href="../html/index.html" class="options thisPage" id="logo"><img src="../img/logo.png"></a>
+        <div id="menu">
+              <a href="../html/index.html" class="options thisPage">דף הבית</a>
+            <a href="../html/catalog.html" class="options">קולקציות</a>
+            <a href="../html/about.html" class="options">למה אופטיקידס?</a>
+            <a href="" class="options">צור קשר</a>
+            <a href="../html/eligibility.html" class="options">קופות חולים</a>
+        </div>
+        <div id="iconsMenu">
+            <div id="hello"></div>
+            <a href="../html/login.html" class="options" title="התחברות/הרשמה"><img id="user" src="../img/user.jpg"></a>
+            <a href="../html/setting.html" class="options" title="הגדרות עיצוב"><img src="../img/Paintbrush.jpg"></a>
+            <div class="options" onclick="openCart()">
+                <div id="count"></div><img src="../img/bag.png">
+            </div>
+        </div>
+
+    </div>
+    <div id="containerImg"></div>
+    <div id="sideCart" class="side-cart"></div>
+    <div id="overlay" class="overlay" onclick="closeCart()"></div>
+    <div id="sale">
+        <div id="white"></div>
+        <div id="pink">
+            <div class="rec">
+                <h1>FRIENDS</h1>
+            </div>
+            <div class="textWhite">
+                <h1>הטבות</h1>
+                <h1>מיוחדות</h1>
+                <h1>לחברי אופטיקידס</h1>
+            </div>
+        </div>
+        <img src="../img/sale.png">
+    </div>
+    <div id="check">
+        <div id="yellow">
+            <div class="rec">
+                <h1>NEW!!!</h1>
+            </div>
+            <div class="textWhite">
+                <h1>לא רואים טוב?</h1>
+                <h1>בדיקות ראייה </h1>
+                <h1> בחנות</h1>
+                <button id="btn">להזמנת תור אונליין</button>
+            </div>
+        </div>
+        <div id="pic">
+            <img src="../img/check.jpg">
+        </div>
+    </div>
+    <div id="blue">
+        <div id="reply">
+            <h1 class="textWhite">נהנתם?</h1>
+            <h1 class="textWhite"> ספרו לנו >>></h1>
+            <h1 class="textWhite">הוספת תגובה</h1>
+            <form onsubmit="addreplay()">
+                <input placeholder="שם מלא" id="nameInput" required>
+                <textarea name="message" rows="6" cols="50" placeholder="התגובה שלך" id="messageTextarea"
+                    required></textarea>
+                <input type="submit" id="btn2">
+            </form>
+        </div>
+        <div id="border">
+            <h1>
+                אנחנו מאמינים שחוויית רכישת<br>
+                המשקפיים של הילדים צריכה<br>
+                להיות מעצימה וחיובית<br>
+                ושמשקפיים הם אביזר אופנה<br>
+                שהולכים איתו בגאווה ובסטייל!
+            </h1>
+        </div>
+    </div>
+    <div id="replayContainer"></div>
+    <script src="../js/index.js"></script>
+    <script src="../js/products.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

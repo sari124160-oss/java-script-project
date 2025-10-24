@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpticKids - הטבות קופות חולים</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-background.jpg">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/eligibility.css"> </head>
+<body>
+   <div id="navbar">
+        <a href="../html/index.html" class="options" id="logo"><img src="../img/logo.png"></a>
+        <div id="menu">
+            <a href="../html/index.html" class="options">דף הבית</a>
+            <a href="../html/catalog.html" class="options">קולקציות</a>
+            <a href="../html/about.html" class="options">למה אופטיקידס?</a>
+            <a href="" class="options">צור קשר</a>
+            <a href="../html/eligibility.html" class="options thisPage">קופות חולים</a>
+        </div>
+          <div id="iconsMenu">
+            <div id="hello"></div>
+            <a href="../html/login.html" class="options" title="התחברות/הרשמה"><img id="user" src="../img/user.jpg"></a>
+            <a href="../html/setting.html" class="options" title="הגדרות עיצוב"><img src="../img/Paintbrush.jpg"></a>
+            <div class="options" onclick="openCart()">
+                <div id="count"></div><img src="../img/bag.png">
+            </div>
+        </div>
+    </div>
+      <div id="sideCart" class="side-cart"></div>
+    <div id="overlay" class="overlay" onclick="closeCart()"></div>
+
+    <main class="health-funds-page-content">
+        <section class="hero-health-funds">
+            <h1>הטבות משקפיים לילדים דרך קופות החולים</h1>
+            <p>מצאו בקלות את ההטבות המגיעות לכם!</p>
+        </section>
+
+        <section class="health-funds-checker-section">
+            <h2>בדקו את ההטבות שלכם</h2>
+            <p>בחרו את קופת החולים ואת הביטוח המשלים שלכם כדי לראות את ההטבות המיוחדות ללקוחות OpticKids:</p>
+            <div class="fund-selection-form">
+                <div class="select-group">
+                    <label for="healthFundSelect">בחרו קופת חולים:</label>
+                    <select id="healthFundSelect">
+                        <option value=""> בחרו קופה </option>
+                        <option value="clalit">כללית</option>
+                        <option value="maccabi">מכבי</option>
+                        <option value="meuhedet">מאוחדת</option>
+                        <option value="leumit">לאומית</option>
+                    </select>
+                </div>
+                <div class="select-group">
+                    <label for="supplementaryInsuranceSelect">בחרו ביטוח משלים:</label>
+                    <select id="supplementaryInsuranceSelect">
+                        <option value=""> בחרו ביטוח </option>
+                        </select>
+                </div>
+                <button id="checkBenefitsBtn">בדקו הטבות</button>
+            </div>
+            <div id="benefitsResult" class="benefits-result">
+            </div>
+        </section>
+
+        <section class="additional-info-cta">
+            <h2>צריכים עזרה במימוש ההטבה?</h2>
+            <p>צוות OpticKids עומד לרשותכם וישמח לסייע בהבנת הזכויות ובתהליך מימוש ההטבות. אל תהססו ליצור קשר!</p>
+            <a href="../html/contact.html" class="cta-button">צרו קשר עכשיו</a>
+        </section>
+    </main>
+    <script src="../js/eligibility.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+
+
+#containerImg {
+  height: 100vh;
+  background-repeat: no-repeat;
+}
+#pink {
+  width: 80%;
+  background-color: rgb(247, 105, 149);
+  height: 70vh;
+}
+#white {
+  width: 20%;
+  background-color: white;
+  height: 70vh;
+}
+#sale {
+  display: flex;
+}
+.rec {
+  width: 210px;
+  height: 210px;
+  border-color: white;
+  border-width: 2px;
+  border-style: solid;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 65%;
+  margin-top: 10%;
+}
+.textWhite {
+  color: white;
+  direction: rtl;
+  margin-right: 18%;
+  font-size: 18px;
+  line-height: 0.5;
+}
+#sale img {
+  height: 550px;
+  position: absolute;
+  margin-top: 15px;
+  margin-left: 30px;
+}
+#yellow {
+  width: 65%;
+  background-color: rgb(252, 194, 63);
+  height: 67vh;
+}
+#check {
+  display: flex;
+  position: relative;
+  margin-top: 8px;
+}
+#pic img {
+  margin: 0%;
+  width: 35%;
+  height: 550px;
+  position: absolute;
+}
+#blue h1 {
+  color: white;
+  margin: 0;
+  line-height: 1.7;
+  font-size: 29px;
+  margin-top: 11%;
+}
+
+#blue {
+  background-color: #1dcece;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  gap: 50px;
+  padding: 40px;
+  margin-top: 8px;
+}
+
+#border {
+  margin-top: 2%;
+  margin-bottom: 2%;
+  margin-left: 2%;
+  direction: rtl;
+  font-size: 15px;
+  width: 500px;
+  height: 50vh;
+  border-color: white;
+  border-width: 5px;
+  color: white;
+  border-style: solid;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#btn {
+  background-color: white;
+  color: rgb(252, 194, 63);
+  border-radius: 25px;
+  border: none;
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+}
+#btn:hover {
+  background-color: rgb(252, 194, 63);
+  color: white;
+  border-radius: 25px;
+  border: white solid 2px;
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  direction: rtl;
+}
+input,
+textarea {
+  font-family: "Rubik", sans-serif;
+  width: 300px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  padding: 0 10px;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+#btn2 {
+  background-color: white;
+  color: #1dcece;
+  border-radius: 25px;
+  border: none;
+  width: 200px;
+  height: 50px;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+#btn2:hover {
+  background-color: #1dcece;
+  color: white;
+  border: white solid 2px;
+}
+#replayContainer {
+  display: flex;
+  direction: rtl;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-bottom: 10px solid rgb(247, 105, 149);
+  padding-bottom: 8px;
+}
+#replayContainer .replay {
+  width: 50%;
+  min-height: 8vh;
+  display: flex;
+}
+.boxIcon {
+  position: relative;
+  margin-left: 40%;
+}
+#icon-count {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  background-color: rgb(247, 105, 149);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.boxIcon {
+  position: relative;
+  display: inline-block;
+}
+.boxIcon img {
+  width: 60px;
+  height: auto;
+}
+
+.replay {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 2px solid rgb(226, 223, 223);
+  padding-bottom: 8px;
+}
+.replay h3 {
+  margin: 0;
+  margin-right: 5px;
+  font-size: 18px;
+}
+
+.divTitel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.divTitel h3 {
+  display: inline-flex;
+  align-items: center;
+}
+
+.divTitel img {
+  height: 30px;
+  margin-left: 5px; /* רווח בין האייקון לטקסט */
+}
+
+.time {
+  font-size: 13px;
+  color: rgb(247, 105, 149);
+  white-space: nowrap; /* גם כאן – לא ירד שורה */
+  margin-left: 10px;
+}

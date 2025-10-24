@@ -1,0 +1,64 @@
+/* reset חלקי */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Rubik", sans-serif;
+  direction: rtl;
+}
+
+/* טופס הגדרות – באמצע, עם מרווח עליון שמספיק מתחת ל-navbar */
+form {
+  max-width: 400px;
+  margin: calc(9vh + 20px);/* גובה הסרגל + רווח קטן */
+  padding: 30px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 24px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* כותרות לכל קבוצה */
+form div {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* תפריטי select */
+select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s;
+}
+
+select:focus {
+  border-color: #84c3f7;
+  outline: none;
+}
+
+/* כפתור שליחה */
+button[type="submit"] {
+  background-color: #ffb6c1; /* ורוד חמוד */
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #f084a1;
+}

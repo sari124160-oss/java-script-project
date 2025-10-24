@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpticKids</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo-background.jpg">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/catalog.css">
+</head>
+
+<body onload="createbutton() ;createProducts()">
+    <div id="navbar">
+        <a href="../html/index.html" class="options" id="logo"><img src="../img/logo.png"></a>
+        <div id="menu">
+            <a href="../html/index.html" class="options">דף הבית</a>
+            <a href="../html/catalog.html" class="options thisPage">קולקציות</a>
+            <a href="../html/about.html" class="options">למה אופטיקידס?</a>
+            <a href="" class="options">צור קשר</a>
+            <a href="../html/eligibility.html" class="options">קופות חולים</a>
+        </div>
+        <div id="iconsMenu">
+            <div id="hello"></div>
+            <a href="../html/login.html" class="options" title="התחברות/הרשמה"><img id="user" src="../img/user.jpg"></a>
+            <a href="../html/setting.html" class="options" title="הגדרות עיצוב"><img src="../img/Paintbrush.jpg"></a>
+            <div class="options" onclick="openCart()">
+                <div id="count"></div><img src="../img/bag.png">
+            </div>
+        </div>
+    </div>
+    <div id="sideCart" class="side-cart"></div>
+    <div id="overlay" class="overlay" onclick="closeCart()"></div>
+    <div id="top">
+    </div>
+    <div id="types"></div>
+    <div id="products"></div>
+    <div class="productDetails">
+        <div class="productDetailsContent">
+        </div>
+    </div>
+    <script src="../js/catalog.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
